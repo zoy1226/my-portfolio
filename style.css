@@ -1,0 +1,286 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.bbody {background-color: black !important;
+ overflow-x: hidden;
+ 
+ /*height: 200vh;*/
+ }
+.start{color: white;
+  font-size: 5vw;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ position: fixed;
+ top: 0;
+ left: 0;
+ overflow: hidden;
+ width: 100vw;     
+  height:100vh;
+  background-color: black;
+ display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+
+ }
+.title-about{position: relative;
+   
+  display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;}
+ 
+.title{position: absolute;
+    display: inline-block;
+    opacity: 0;
+ top: 50%;
+ 
+ transform: translateY(-50%);
+ white-space: nowrap;
+ z-index: 2;
+ font-size: 5vw;
+ }
+.square{display: inline-block;
+    background-color: white;
+ width: 10vw;
+ height: 10vw;
+position: absolute;
+ right: 0;
+ 
+ top: 50%;
+ 
+ transform: translateY(-50%);
+ pointer-events: none !important;
+ z-index: 5;
+ 
+ }
+.nnav{position:fixed;
+    top: 0;      
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+opacity: 0;
+ visibility: hidden;
+ 
+ display: flex;
+ justify-content: center;
+ align-items: center;
+
+z-index: 90;}
+.title-about a{position: relative;
+    z-index: 90;}
+.nnav ul{
+    display: flex;
+ justify-content: center;
+ align-items: center;
+ font-size: 2vw;
+ gap: 6vw;
+list-style: none;}
+.nnav a{text-decoration: none;
+color: white;
+}
+
+.icon img{height: 5vw;
+ width: 5vw;
+ display: block;
+ transition: all 0.3s ease;
+ }
+.icon{position: absolute;
+ top: 50%;
+ transform: translateY(-50%);
+transition: all 0.3s;}
+.icon:hover a img, 
+.title-about:hover img {
+    /* 1. 把所有顏色變成黑色 */
+    filter: brightness(0) !important; 
+    
+    /* 2. 確保它是顯示的 */
+    opacity: 1 !important;
+    
+    /* 3. 讓變色過程有 0.3 秒的平滑感 */
+    transition: all 0.3s ease;
+}
+
+
+.icon a {
+    position: relative;
+    z-index: 1001; /* 確保它比擋住它的內容層級高 */
+}
+.title-about::before {
+    content: "";
+    position: absolute;
+    width: 10vw;
+    height: 10vw;
+    background-color: white;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%) scale(0); /* 初始縮小到看不見 */
+    opacity: 0;
+    z-index: -1; /* 墊在文字下面 */
+    transition: all 0.3s ease;
+    pointer-events: none;
+}
+
+/* 滑鼠移入時跳出來 */
+.title-about:hover::before {
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 1;
+}
+.title-about:hover .icon{filter: brightness(0);}
+.title-about:hover a,.title-about:hover strong{color: black !important;
+position: relative;
+    z-index: 10;}
+
+.nnav .square {
+    display: none !important;
+}
+
+.by-1{
+    position: absolute;
+    left: 0;
+    transform: translateY(-50%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 2vw;  
+  height: 2vw;
+  z-index: 11;
+ 
+    }
+.by-2{left: auto;
+ right: 5vw;
+ transform: translateY(-50%);
+z-index: 11;
+ }
+.main-container, .micro-container,.sliding-container {
+    position: relative; 
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column; 
+    justify-content: center; 
+    padding: 10vw;
+    overflow: hidden;
+}
+/*.main-container{background-color: antiquewhite;}*/
+
+/*.micro-container{background-color: aliceblue;}*/
+.ba-1,.ba-2{max-width: 500px;color: white;}
+.bigfont h2{ font-size: 60pt; color: #EB6868;
+
+margin-top: -15vh;}
+.bs-1{  color: #EB6868;
+ display: inline-block;
+ line-height: 0.8;
+font-size: 100pt;}
+.bigfont span{
+display: block;
+margin-left: 20vw !important;
+margin-top: 4vh ;
+line-height: 0.5 ;
+}
+/*.bs-2,.bs-3,.bs-4{position: absolute;
+ right: 5vw;
+ bottom: 10vh;
+ 
+ color:#464646;
+ z-index: 1;
+}*/
+/*.bs-2 h1,.bs-3 h1,.bs-4 h1{font-size: 30vw;
+}*/
+.secondfont{color: white;
+ margin-top: -55vh;
+position: absolute;
+right: 10vw;}
+.bigfont span{display: block;
+ color:#EB6868 ;
+ font-size: 20pt;
+ line-height: 1.2;/*調整上下行距*/
+ margin-left: 17vw;
+ position: relative;
+ top: -15vh;
+}
+.ba-1 p,.ba-2 p,.ba-3 p{position: absolute;
+ bottom: 10vh;}
+.micro-container{color: white;}
+.sliding-container{color: white;}
+.big-2,.big-3{font-size: 5vw;}
+.big-3{color: #E2D476;}
+.letter-container{
+    position: fixed ;
+    width: 30vw;         
+    height: 20vh;       
+    right: 0 !important;            
+    top: 50% ;
+  left: auto !important;
+ 
+    z-index: 999;   
+    pointer-events: none;   
+    /*background-color: #E2D476;*/
+   
+}
+.bs-2,.bs-3, .bs-4 {
+    opacity: 0;
+    
+}
+
+.bigg {
+    position: absolute;
+  
+    top: 50% ;
+    
+    color: #464646;
+    font-size: 30vw;
+    
+     margin: 0 ;     
+     white-space: nowrap;
+}
+.ccontainer {
+    position: relative;
+    background-color: #363636;
+    width: 100vw;
+    height: 100vh;
+    color: white;
+    z-index: 90;
+    margin-top: 10%;
+    
+    display: flex !important;
+    flex-direction: column; 
+    justify-content: space-between; 
+    padding: 10% 5% 5% 5%; 
+    box-sizing: border-box;
+    opacity: 1 !important;
+   margin-bottom: -100vh; 
+    padding-bottom: 5%;
+}
+
+
+.top-row {
+    width: 100%;
+    display: flex;
+    justify-content: space-between; 
+    align-items: center; 
+}
+
+/* 標題樣式 */
+.top-row h1 {
+    font-size: 50pt;
+    margin: 0;
+}
+
+/* 箭頭圖片樣式 */
+.top-row img {
+    width: 150px; 
+    display: block;
+}
+
+/* 下半部：電子郵件樣式 */
+.oone-container {
+    font-size: 14pt;
+    line-height: 1.8;
+    margin: 0;
+    width: 100%;
+    text-align: left; 
+}

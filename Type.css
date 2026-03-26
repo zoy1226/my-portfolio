@@ -1,0 +1,200 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.bbody {background-color: black !important;
+ overflow-x: hidden;
+ 
+ height: 600vh;
+ }
+.nnav {
+   position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    opacity: 1 !important;
+    visibility: visible !important;
+    pointer-events: none;
+}
+
+
+.title-about {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    min-width: 6vw;
+    min-height: 6vw;
+    pointer-events: auto; 
+}
+
+
+.title-about::before {
+    content: "";
+    position: absolute;
+    width: 8vw; 
+    height: 8vw;
+    background-color: white;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%) scale(0); 
+    opacity: 0;
+    z-index: -1; 
+    transition: all 0.3s;
+}
+
+
+.title-about:hover::before {
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 1;
+}
+
+.title-about:hover a, 
+.title-about:hover strong {
+    color: black !important;
+}
+
+
+.icon img {
+    height: 30px;
+    width: 30px;
+    display: block;
+    transition: filter 0.3s ease;
+}
+
+
+.title-about:hover img {
+    filter: brightness(0) !important;
+}
+
+
+.by-1, .by-2 {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+}
+.by-1 { left: 8vw; }
+.by-2 { right: 8vw; }
+
+
+.nnav .square { display: none !important; } /* 舊的正方形直接殺掉 */
+.nnav ul {
+    display: flex;
+    gap:5px;
+    list-style: none;
+    font-size: 12px;
+}
+.wweb{position: relative;
+ width: 100vw;
+    height: 100vh;
+    overflow: hidden;}
+.imgg img{width: 100vw;
+ height:100vh;
+object-fit: cover;/* 關鍵：確保圖片比例正確且填滿，不會變形 */
+z-index: 1;}
+.web h1{position: absolute;
+    font-size: 50px;
+    top: 10%;        
+    left: 5%;
+ color: black;
+ z-index: 10;}
+.web img{position: absolute;
+    top: 20%;
+    left: -10%;
+z-index: 2;
+ width: 70vw;
+ height:50vh;
+ object-fit: contain;
+ display: block;
+}
+/*.container{display: flex;
+    justify-content: space-around;
+    align-items: center;
+   }*/
+.container{display: flex;
+flex-direction: row-reverse; /* 關鍵：將順序反轉，讓 HTML 後寫的圖片排到左邊 */
+    justify-content: space-around;     /* 讓整組內容在畫面中間 */
+    align-items: center;         /* 垂直置中 */
+    min-height: 100vh;           /* 讓每一組佔滿一屏高度 */
+    background-color: black;
+    padding: 0 10%;
+    gap: 80px;                   /* 圖片與文字之間的固定間距 */
+}
+.one-container,.two-container{color: white;
+
+    display: flex;
+    flex-direction: column;
+    text-align: left;            /* 文字靠左對齊 */
+    flex: 1;
+ }
+.one-container h1, .two-container h1 {
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+.three-container, .four-container {
+    flex: 1;                     /* 自動分配空間 */
+    display: flex;
+    justify-content: flex-end;   /* 讓圖片靠近中間的文字 */
+}
+.three-container img,.four-container img{
+
+ width: 400px;
+ height:700px;
+ object-fit: contain;
+ }
+.five-container img{width: 100vw;
+ height:100vh;
+object-fit: cover;
+z-index: 1;}
+.ccontainer {
+    background-color: #363636;
+    width: 100vw;
+    height: 100vh;
+    color: white;
+    z-index: 90;
+    margin-top: 10%;
+    
+    display: flex;
+    flex-direction: column; 
+    justify-content: space-between; 
+    padding: 10% 5% 5% 5%; 
+    box-sizing: border-box;
+}
+
+
+.top-row {
+    width: 100%;
+    display: flex;
+    justify-content: space-between; 
+    align-items: center; 
+}
+
+/* 標題樣式 */
+.top-row h1 {
+    font-size: 50pt;
+    margin: 0;
+}
+
+/* 箭頭圖片樣式 */
+.top-row img {
+    width: 150px; 
+    display: block;
+}
+
+/* 下半部：電子郵件樣式 */
+.oone-container {
+    font-size: 14pt;
+    line-height: 1.8;
+    margin: 0;
+    width: 100%;
+    text-align: left; 
+}
+
+
